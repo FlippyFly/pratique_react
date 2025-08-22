@@ -26,15 +26,11 @@ declare module 'styled-components' {
   export interface DefaultTheme {
     corPrincipal: string
     corSecundaria: string
-    corTitle: string
-    corFundo: string
   }
 }
 export const Cores = {
   corPrincipal: '#282627ff',
-  corSecundaria: '#f10fadff',
-  corTitle: '#030001ff',
-  corFundo: '#f9f5e7'
+  corSecundaria: '#f10fadff'
 }
 
 export default EstiloGLobal

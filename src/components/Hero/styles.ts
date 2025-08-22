@@ -21,7 +21,7 @@ const FormHero = styled.form`
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: ${Cores.corFundo};
+    background-color: ${Cores.corPrincipal};
     content: '';
     opacity: 0.1;
     z-index: 1;
@@ -32,10 +32,8 @@ export const HeroTitle = styled.h2`
   position: relative;
   font-family: Gloock, serif;
   font-size: 40px;
-  color: ${Cores.corTitle};
-  background-color: ${Cores.corFundo};
+  color: ${Cores.corSecundaria};
   z-index: 2;
-  opacity: 0.7;
 
   @media (max-width: 768px) {
     font-size: 24px;
