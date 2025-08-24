@@ -24,7 +24,9 @@ const Vaga = (props: Props) => (
       </li>
       <li>Requisitos: {props.requisitos.join(', ')}</li>
     </ul>
-    <VacanciesLink href="#">Ver detalhes e candidatar-se</VacanciesLink>
+    <VacanciesLink href="/vaga/frontend">
+      Ver detalhes e candidatar-se
+    </VacanciesLink>
   </VacanciesList>
 )
 

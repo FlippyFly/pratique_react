@@ -29,8 +29,8 @@ declare module 'styled-components' {
   }
 }
 export const Cores = {
-  corPrincipal: '#282627ff',
-  corSecundaria: '#f10fadff'
+  corPrincipal: ' #a7727d',
+  corSecundaria: ' #f9f5e7'
 }
 
 export default EstiloGLobal
